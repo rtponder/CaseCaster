@@ -5,7 +5,6 @@ CaseCaster is a predictive analytics platform for personal injury law firms. It 
 > Built and deployed for a production personal injury law firm client. This repo showcases the architecture and core prediction logic using sample data; client-identifying details, credentials, and proprietary datasets have been removed or replaced.
 
 ![CaseCaster demo](docs/screenshot-1.png)
-*Replace with a real screenshot or GIF of the app in action.*
 
 ## What it does
 
