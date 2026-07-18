@@ -1,0 +1,151 @@
+CASE_ID,CASE_TYPE,INJURY_SEVERITY,LIABILITY_STANCE,PLAINTIFF_TYPE,DEFENDANT_TYPE,INSURANCE_CARRIER,INTAKE_DATE,RESOLUTION_DATE,DAYS_TO_RESOLUTION,WON,SETTLEMENT_AMOUNT,MEDICAL_SPECIALS,LOST_WAGES,FIRST_OFFER_AMOUNT,RECOVERY_MULTIPLE
+1,Dog Bite,Moderate,Unclear,Individual Driver,Individual,Other,2023-08-17,,,False,,,,,
+2,Slip and Fall,Moderate,Unclear,Employee,Commercial,USAA,2023-02-21,2023-06-29,128.0,True,17871.78,5007.39,2082.23,12083.33,3.57
+3,Auto Accident,Catastrophic,Unclear,Employee,Individual,GEICO,2024-07-17,2025-02-06,204.0,True,957524.05,244342.74,64240.8,745021.64,3.92
+4,Slip and Fall,Minor,Clear,Employee,Commercial,Progressive,2024-05-16,2024-12-26,224.0,True,11403.18,4999.38,2580.33,7590.07,2.28
+5,Auto Accident,Minor,Comparative Fault,Employee,Individual,State Farm,2024-04-02,,,False,,,,,
+6,Dog Bite,Moderate,Contested,Individual Driver,Individual,State Farm,2023-10-13,,,False,,,,,
+7,Dog Bite,Moderate,Contested,Individual Driver,Individual,State Farm,2023-07-29,2024-03-16,231.0,True,53403.14,25614.88,3308.2,43043.03,2.08
+8,Auto Accident,Moderate,Contested,Pedestrian,Government,Allstate,2023-06-28,2024-01-21,207.0,True,16022.04,9287.49,4283.2,12038.15,1.73
+9,Auto Accident,Moderate,Clear,Pedestrian,Individual,Progressive,2025-05-14,2025-11-05,175.0,True,18944.25,10553.81,6131.22,12188.36,1.8
+10,Premises Liability,Minor,Unclear,Employee,Government,Liberty Mutual,2023-03-07,,,False,,,,,
+11,Workplace Injury,Moderate,Clear,Employee,Commercial,State Farm,2023-03-03,2023-09-03,184.0,True,34444.19,11225.92,4401.11,24172.66,3.07
+12,Auto Accident,Moderate,Clear,Passenger,Commercial,Progressive,2023-07-11,2024-04-03,267.0,True,22676.68,5947.51,2322.68,17807.49,3.81
+13,Slip and Fall,Minor,Unclear,Pedestrian,Government,State Farm,2024-03-23,,,False,,,,,
+14,Slip and Fall,Moderate,Clear,Pedestrian,Individual,GEICO,2024-04-21,2024-10-09,171.0,True,55327.23,29896.55,11271.54,47931.92,1.85
+15,Premises Liability,Minor,Comparative Fault,Employee,Government,State Farm,2025-10-31,,,False,,,,,
+16,Slip and Fall,Moderate,Comparative Fault,Employee,Government,Progressive,2023-02-24,,,False,,,,,
+17,Auto Accident,Catastrophic,Clear,Pedestrian,Individual,Other,2024-02-12,,,False,,,,,
+18,Workplace Injury,Moderate,Clear,Individual Driver,Government,Allstate,2025-05-09,2025-11-30,205.0,True,26810.72,6978.26,1538.6,23085.25,3.84
+19,Dog Bite,Minor,Clear,Passenger,Government,State Farm,2024-03-27,2024-10-31,218.0,True,9008.89,4844.16,518.17,7415.77,1.86
+20,Auto Accident,Moderate,Clear,Pedestrian,Commercial,Allstate,2025-07-08,2025-11-12,127.0,True,47193.32,14098.25,2333.67,40618.18,3.35
+21,Workplace Injury,Moderate,Clear,Individual Driver,Commercial,Other,2024-07-23,,,True,39983.91,,,,
+22,Premises Liability,Minor,Clear,Pedestrian,Individual,Other,2023-01-14,2023-05-22,128.0,True,8608.58,2486.66,270.84,7456.08,3.46
+23,Dog Bite,Severe,Clear,Passenger,Commercial,USAA,2023-11-23,2024-04-19,148.0,True,140917.6,45024.08,24031.39,106196.74,3.13
+24,Auto Accident,Minor,Comparative Fault,Pedestrian,Government,State Farm,2025-05-15,2025-10-19,157.0,True,12895.97,5666.47,974.27,8264.08,2.28
+25,Auto Accident,Minor,Clear,Pedestrian,Individual,State Farm,2024-11-27,2025-04-22,146.0,True,11168.57,4496.07,1164.46,8259.17,2.48
+26,Workplace Injury,Severe,Clear,Individual Driver,Individual,Progressive,2024-07-23,2025-04-23,274.0,True,69358.28,28495.18,10311.74,60267.74,2.43
+27,Dog Bite,Minor,Unclear,Employee,Government,USAA,2023-11-15,,,False,,,,,
+28,Premises Liability,Severe,Clear,Individual Driver,Commercial,GEICO,2024-03-16,,,False,,,,,
+29,Premises Liability,Minor,Clear,Pedestrian,Individual,Progressive,2024-11-20,2025-07-09,231.0,True,7553.57,2349.95,583.82,4797.66,3.21
+30,Workplace Injury,Moderate,Clear,Pedestrian,Commercial,USAA,2023-07-29,2024-03-14,229.0,True,43481.29,19582.73,9153.88,36198.14,2.22
+31,Premises Liability,Severe,Clear,Visitor,Individual,Liberty Mutual,2023-07-09,2023-10-02,85.0,True,242187.25,69152.68,27442.62,162398.77,3.5
+32,Dog Bite,Catastrophic,Clear,Employee,Commercial,State Farm,2025-02-17,2025-07-07,140.0,True,793808.99,297868.69,107624.69,535647.44,2.66
+33,Dog Bite,Moderate,Contested,Individual Driver,Individual,State Farm,2023-07-18,2024-02-05,202.0,True,49844.46,15683.84,4184.74,32174.67,3.18
+34,Dog Bite,Minor,Clear,Visitor,Individual,State Farm,2025-01-05,2025-09-01,239.0,True,7599.84,2286.21,860.75,4846.62,3.32
+35,Dog Bite,Moderate,Clear,Employee,Commercial,Other,2024-12-05,2025-10-20,319.0,True,20486.48,6896.31,3055.4,18520.5,2.97
+36,Slip and Fall,Severe,Clear,Visitor,Commercial,GEICO,2024-06-25,2025-01-22,211.0,True,81011.8,20290.56,10948.79,65229.3,3.99
+37,Dog Bite,Minor,Unclear,Individual Driver,Commercial,State Farm,2023-03-30,,,False,,,,,
+38,Auto Accident,Severe,Clear,Employee,Municipal,Allstate,2025-07-29,,,True,175125.78,,,,
+39,Dog Bite,Minor,Comparative Fault,Passenger,Government,Other,2023-09-13,,,False,,,,,
+40,Auto Accident,Minor,Clear,Individual Driver,Commercial,Liberty Mutual,2025-02-14,2025-06-23,129.0,True,11815.45,5959.56,1402.76,8120.85,1.98
+41,Workplace Injury,Moderate,Clear,Individual Driver,Individual,USAA,2023-06-11,,,True,23259.0,,,,
+42,Workplace Injury,Moderate,Comparative Fault,Employee,Commercial,Allstate,2024-08-23,2025-05-09,259.0,True,41010.77,12620.87,5359.03,26116.57,3.25
+43,Auto Accident,Moderate,Contested,Visitor,Individual,State Farm,2025-01-10,2025-09-11,244.0,True,42494.44,13767.52,4211.56,32577.98,3.09
+44,Auto Accident,Moderate,Clear,Pedestrian,Individual,GEICO,2024-01-29,2024-10-01,246.0,True,40459.74,12430.01,5270.0,28368.58,3.26
+45,Auto Accident,Severe,Contested,Individual Driver,Commercial,Progressive,2023-05-23,,,False,,,,,
+46,Workplace Injury,Moderate,Contested,Pedestrian,Government,Progressive,2023-04-04,,,False,,,,,
+47,Auto Accident,Minor,Clear,Pedestrian,Individual,Liberty Mutual,2024-04-11,2024-06-10,60.0,True,7467.14,3963.38,1587.02,6438.1,1.88
+48,Auto Accident,Catastrophic,Unclear,Individual Driver,Government,Progressive,2024-08-15,,,False,,,,,
+49,Premises Liability,Minor,Clear,Employee,Individual,State Farm,2023-06-13,,,False,,,,,
+50,Dog Bite,Catastrophic,Clear,Pedestrian,Individual,Progressive,2024-04-21,2024-10-25,187.0,True,695860.59,370792.94,70622.46,447915.92,1.88
+51,Auto Accident,Minor,Clear,Individual Driver,Commercial,GEICO,2023-07-26,2023-10-12,78.0,True,10651.06,3410.66,1483.98,7189.61,3.12
+52,Auto Accident,Moderate,Contested,Pedestrian,Individual,USAA,2025-02-17,2025-09-02,197.0,True,37715.62,9993.86,3933.2,24729.33,3.77
+53,Auto Accident,Moderate,Contested,Pedestrian,Individual,USAA,2024-07-23,,,False,,,,,
+54,Auto Accident,Minor,Unclear,Individual Driver,Individual,Progressive,2025-07-17,,,False,,,,,
+55,Premises Liability,Moderate,Unclear,Visitor,Commercial,Liberty Mutual,2025-01-17,,,False,,,,,
+56,Dog Bite,Severe,Clear,Employee,Commercial,GEICO,2023-11-30,2024-06-11,194.0,True,247069.84,111264.12,51946.63,167505.91,2.22
+57,Auto Accident,Minor,Clear,Pedestrian,Commercial,Other,2025-01-28,2025-04-11,73.0,True,12524.19,7315.33,2763.23,8343.73,1.71
+58,Workplace Injury,Severe,Clear,Employee,Individual,State Farm,2024-12-28,2025-07-10,194.0,True,207006.93,56503.06,26540.38,137964.54,3.66
+59,Auto Accident,Minor,Contested,Passenger,Individual,GEICO,2024-03-05,,,False,,,,,
+60,Workplace Injury,Moderate,Clear,Visitor,Government,Progressive,2024-06-30,2024-12-02,155.0,True,32862.3,15025.77,8163.18,27527.55,2.19
+61,Auto Accident,Minor,Comparative Fault,Pedestrian,Municipal,Progressive,2023-05-27,2023-11-14,171.0,True,14970.96,4603.33,1830.31,11550.02,3.25
+62,Workplace Injury,Moderate,Clear,Visitor,Individual,State Farm,2023-12-17,2024-07-03,199.0,True,43554.31,18469.06,5728.93,27572.92,2.36
+63,Dog Bite,Moderate,Clear,Passenger,Individual,Progressive,2025-12-29,,,False,,,,,
+64,Slip and Fall,Moderate,Clear,Visitor,Individual,Progressive,2024-05-16,2025-04-03,322.0,True,50638.85,14637.37,4672.15,37843.04,3.46
+65,Workplace Injury,Moderate,Comparative Fault,Employee,Government,State Farm,2023-12-01,2024-08-26,269.0,True,57990.72,20846.25,6597.55,51873.7,2.78
+66,Workplace Injury,Minor,Clear,Visitor,Individual,State Farm,2025-08-04,2026-01-18,167.0,True,3611.53,2030.09,593.3,3195.3,1.78
+67,Premises Liability,Minor,Clear,Pedestrian,Individual,State Farm,2025-02-16,,,True,9098.01,,,,
+68,Slip and Fall,Minor,Contested,Passenger,Government,USAA,2024-07-06,2025-03-10,247.0,True,8758.36,2730.04,584.57,6921.59,3.21
+69,Workplace Injury,Minor,Contested,Visitor,Individual,State Farm,2024-03-25,,,True,5259.86,,,,
+70,Auto Accident,Minor,Contested,Employee,Individual,Allstate,2024-10-26,,,False,,,,,
+71,Workplace Injury,Moderate,Clear,Visitor,Government,Progressive,2023-04-25,,,False,,,,,
+72,Workplace Injury,Moderate,Comparative Fault,Employee,Individual,Liberty Mutual,2024-04-14,2024-12-24,254.0,True,29293.6,17279.6,1985.73,23007.14,1.7
+73,Auto Accident,Minor,Comparative Fault,Visitor,Commercial,Progressive,2023-03-07,,,False,,,,,
+74,Auto Accident,Moderate,Clear,Employee,Commercial,Other,2024-10-08,2025-04-01,175.0,True,41308.75,22731.15,12471.47,26820.55,1.82
+75,Slip and Fall,Moderate,Clear,Employee,Commercial,Progressive,2025-04-01,,,True,41807.12,,,,
+76,Auto Accident,Severe,Clear,Individual Driver,Commercial,GEICO,2024-07-02,2025-01-20,202.0,True,167718.18,49386.17,29222.22,128064.71,3.4
+77,Slip and Fall,Minor,Comparative Fault,Passenger,Individual,State Farm,2023-05-16,,,False,,,,,
+78,Auto Accident,Catastrophic,Clear,Pedestrian,Individual,USAA,2024-03-08,,,False,,,,,
+79,Premises Liability,Severe,Clear,Pedestrian,Commercial,Liberty Mutual,2024-10-06,,,True,231754.93,,,,
+80,Workplace Injury,Severe,Clear,Pedestrian,Individual,Liberty Mutual,2024-03-11,2024-12-30,294.0,True,196669.38,52883.36,15723.01,156140.56,3.72
+81,Premises Liability,Moderate,Contested,Individual Driver,Municipal,GEICO,2025-10-19,2026-04-18,181.0,True,20899.89,10958.54,4846.75,16459.99,1.91
+82,Workplace Injury,Minor,Clear,Employee,Government,USAA,2025-03-21,2025-11-05,229.0,True,9264.15,3468.37,796.75,8252.5,2.67
+83,Slip and Fall,Catastrophic,Comparative Fault,Employee,Individual,Progressive,2025-07-28,2026-01-17,173.0,True,1106559.76,279334.01,165137.61,701909.33,3.96
+84,Auto Accident,Minor,Clear,Pedestrian,Commercial,State Farm,2023-10-20,,,False,,,,,
+85,Auto Accident,Minor,Clear,Individual Driver,Commercial,Liberty Mutual,2024-06-26,2024-09-21,87.0,True,12120.18,3532.67,718.57,7716.08,3.43
+86,Auto Accident,Severe,Clear,Visitor,Individual,USAA,2023-10-13,2024-05-03,203.0,True,106599.2,32543.28,17106.94,69342.39,3.28
+87,Auto Accident,Moderate,Clear,Passenger,Individual,Other,2024-05-20,,,False,,,,,
+88,Slip and Fall,Moderate,Contested,Passenger,Individual,State Farm,2024-06-22,2025-01-14,206.0,True,57894.25,30327.92,11439.94,48090.57,1.91
+89,Auto Accident,Minor,Clear,Individual Driver,Individual,Allstate,2025-05-27,2025-12-10,197.0,True,5246.87,1321.13,672.66,3567.34,3.97
+90,Slip and Fall,Minor,Unclear,Visitor,Individual,State Farm,2025-03-28,2025-08-25,150.0,True,12010.06,3447.12,710.03,7689.43,3.48
+91,Slip and Fall,Moderate,Clear,Pedestrian,Individual,State Farm,2025-01-11,2025-07-12,182.0,True,43452.73,17504.9,9818.96,34497.84,2.48
+92,Premises Liability,Moderate,Comparative Fault,Visitor,Commercial,GEICO,2024-03-25,,,False,,,,,
+93,Premises Liability,Severe,Clear,Visitor,Government,Liberty Mutual,2023-10-11,,,False,,,,,
+94,Auto Accident,Catastrophic,Clear,Pedestrian,Commercial,GEICO,2025-11-09,2026-06-23,226.0,True,1111732.01,436272.32,184776.99,874566.11,2.55
+95,Slip and Fall,Moderate,Clear,Visitor,Commercial,Allstate,2025-10-07,2026-04-27,202.0,True,23901.44,6937.25,3678.93,19537.85,3.45
+96,Premises Liability,Minor,Clear,Individual Driver,Individual,Progressive,2023-07-06,2024-01-20,198.0,True,9504.95,2921.47,1684.11,6764.94,3.25
+97,Auto Accident,Moderate,Clear,Employee,Individual,Allstate,2023-04-07,2023-09-02,148.0,True,42460.23,16269.18,9240.39,27806.45,2.61
+98,Auto Accident,Moderate,Contested,Visitor,Commercial,Progressive,2023-08-13,2024-01-07,147.0,True,52949.53,13420.2,6340.99,35720.39,3.95
+99,Dog Bite,Moderate,Contested,Employee,Commercial,Progressive,2023-11-10,2024-06-03,206.0,True,24848.55,7019.09,3722.12,20989.61,3.54
+100,Auto Accident,Minor,Comparative Fault,Passenger,Government,State Farm,2023-11-24,,,False,,,,,
+101,Workplace Injury,Minor,Clear,Individual Driver,Commercial,Other,2025-05-14,,,False,,,,,
+102,Dog Bite,Minor,Unclear,Pedestrian,Commercial,State Farm,2023-05-11,,,False,,,,,
+103,Slip and Fall,Moderate,Comparative Fault,Employee,Municipal,Other,2025-02-27,2025-11-28,274.0,True,58949.88,25677.09,8488.96,44918.01,2.3
+104,Auto Accident,Moderate,Clear,Employee,Government,USAA,2025-02-20,2025-11-05,258.0,True,48696.94,13899.62,4804.11,31488.17,3.5
+105,Auto Accident,Severe,Clear,Passenger,Commercial,State Farm,2025-08-16,2026-02-12,180.0,True,207178.54,130539.4,55626.6,137062.4,1.59
+106,Auto Accident,Minor,Unclear,Individual Driver,Government,GEICO,2025-12-19,,,False,,,,,
+107,Premises Liability,Minor,Comparative Fault,Passenger,Government,GEICO,2024-05-29,2024-07-27,59.0,True,12017.89,6686.73,956.14,10114.83,1.8
+108,Auto Accident,Severe,Clear,Pedestrian,Municipal,State Farm,2023-01-24,2023-09-02,221.0,True,226266.0,57442.66,30813.94,189161.84,3.94
+109,Auto Accident,Moderate,Clear,Passenger,Commercial,GEICO,2023-08-23,,,True,17225.66,,,,
+110,Premises Liability,Moderate,Clear,Employee,Individual,Liberty Mutual,2024-06-30,2024-11-11,134.0,True,27181.35,9691.03,2494.23,19667.45,2.8
+111,Premises Liability,Minor,Clear,Individual Driver,Government,Allstate,2024-11-27,2025-05-17,171.0,True,8713.1,2269.71,294.48,7215.29,3.84
+112,Slip and Fall,Minor,Comparative Fault,Passenger,Individual,State Farm,2023-08-17,2024-01-14,150.0,True,4616.3,1264.5,329.02,3605.42,3.65
+113,Auto Accident,Moderate,Clear,Visitor,Individual,USAA,2024-08-24,,,False,,,,,
+114,Auto Accident,Moderate,Clear,Employee,Government,Liberty Mutual,2025-06-09,2025-12-30,204.0,True,16987.88,6786.57,1777.87,10790.6,2.5
+115,Slip and Fall,Severe,Clear,Visitor,Commercial,GEICO,2023-11-20,,,False,,,,,
+116,Slip and Fall,Minor,Clear,Visitor,Individual,State Farm,2025-07-18,,,False,,,,,
+117,Slip and Fall,Moderate,Contested,Passenger,Municipal,Progressive,2023-01-07,2023-09-02,238.0,True,35781.81,11370.55,4288.97,28390.2,3.15
+118,Auto Accident,Moderate,Clear,Visitor,Individual,Liberty Mutual,2024-06-23,2025-02-05,227.0,True,48999.28,22858.88,11735.63,31334.42,2.14
+119,Slip and Fall,Moderate,Clear,Employee,Individual,Other,2025-10-22,,,True,45618.85,,,,
+120,Slip and Fall,Minor,Comparative Fault,Visitor,Government,GEICO,2024-01-01,2024-07-02,183.0,True,6968.59,1884.98,540.1,5040.43,3.7
+121,Auto Accident,Minor,Comparative Fault,Individual Driver,Commercial,Other,2025-11-05,,,False,,,,,
+122,Slip and Fall,Severe,Clear,Pedestrian,Individual,Liberty Mutual,2023-08-06,2024-01-17,164.0,True,175370.17,68438.52,19504.44,133992.11,2.56
+123,Auto Accident,Severe,Comparative Fault,Individual Driver,Individual,USAA,2024-09-03,2025-03-24,202.0,True,191124.09,100144.7,43479.36,148346.0,1.91
+124,Premises Liability,Minor,Contested,Passenger,Commercial,State Farm,2025-11-05,2026-06-17,224.0,True,4161.72,1075.85,325.44,2766.21,3.87
+125,Workplace Injury,Minor,Comparative Fault,Visitor,Commercial,GEICO,2024-02-12,2024-09-05,206.0,True,14922.52,3829.46,460.3,10270.86,3.9
+126,Auto Accident,Catastrophic,Clear,Visitor,Municipal,USAA,2023-11-10,2024-06-20,223.0,True,397969.79,140266.26,78250.68,287607.77,2.84
+127,Auto Accident,Moderate,Clear,Individual Driver,Individual,State Farm,2025-02-04,,,True,54028.64,,,,
+128,Premises Liability,Severe,Unclear,Visitor,Government,Other,2023-11-27,2024-06-15,201.0,True,163264.16,43568.43,25526.83,112408.43,3.75
+129,Slip and Fall,Moderate,Clear,Passenger,Individual,State Farm,2025-12-22,2026-07-10,200.0,True,56880.8,18769.12,2207.02,48254.71,3.03
+130,Auto Accident,Catastrophic,Clear,Passenger,Commercial,Other,2023-01-02,,,False,,,,,
+131,Auto Accident,Minor,Clear,Individual Driver,Municipal,GEICO,2024-10-25,2025-05-23,210.0,True,10413.47,2844.94,1634.19,8174.16,3.66
+132,Auto Accident,Minor,Contested,Pedestrian,Municipal,Progressive,2025-09-27,,,False,,,,,
+133,Auto Accident,Moderate,Comparative Fault,Individual Driver,Individual,Liberty Mutual,2023-02-09,2023-07-22,163.0,True,19829.06,7226.02,2599.74,14643.76,2.74
+134,Slip and Fall,Catastrophic,Contested,Pedestrian,Commercial,GEICO,2023-08-18,2023-11-22,96.0,True,855728.53,525927.8,310662.16,641234.1,1.63
+135,Workplace Injury,Moderate,Clear,Visitor,Commercial,Liberty Mutual,2025-01-13,2025-07-05,173.0,True,43397.94,18317.67,7899.77,30222.94,2.37
+136,Workplace Injury,Moderate,Contested,Visitor,Government,GEICO,2024-09-21,,,False,,,,,
+137,Premises Liability,Minor,Clear,Passenger,Commercial,USAA,2024-05-05,2025-03-06,305.0,True,4853.08,2433.64,597.86,3556.16,1.99
+138,Workplace Injury,Severe,Comparative Fault,Employee,Individual,Progressive,2023-04-29,2023-11-14,199.0,True,118583.31,65220.51,24465.51,81640.04,1.82
+139,Auto Accident,Moderate,Comparative Fault,Pedestrian,Government,GEICO,2024-05-08,,,False,,,,,
+140,Auto Accident,Moderate,Clear,Employee,Individual,Liberty Mutual,2023-06-11,2023-12-15,187.0,True,34746.98,15392.4,4381.24,28527.93,2.26
+141,Dog Bite,Catastrophic,Contested,Employee,Government,Other,2023-06-25,,,False,,,,,
+142,Dog Bite,Moderate,Clear,Employee,Individual,GEICO,2025-09-22,2026-04-23,213.0,True,39847.32,11094.8,1712.24,32861.36,3.59
+143,Dog Bite,Severe,Unclear,Employee,Government,Progressive,2023-05-22,2023-11-11,173.0,True,238373.02,100936.99,38204.74,190981.1,2.36
+144,Auto Accident,Minor,Clear,Visitor,Municipal,GEICO,2025-12-26,,,False,,,,,
+145,Auto Accident,Severe,Clear,Visitor,Individual,Allstate,2023-09-15,,,False,,,,,
+146,Workplace Injury,Minor,Contested,Visitor,Individual,Progressive,2023-09-20,,,False,,,,,
+147,Dog Bite,Minor,Clear,Pedestrian,Municipal,State Farm,2025-08-31,2026-02-17,170.0,True,4068.5,1635.19,774.32,3164.25,2.49
+148,Auto Accident,Minor,Contested,Pedestrian,Commercial,USAA,2023-12-05,,,False,,,,,
+149,Slip and Fall,Moderate,Unclear,Individual Driver,Commercial,Liberty Mutual,2024-06-26,2025-03-08,255.0,True,23341.89,8776.56,2147.75,15581.72,2.66
+150,Workplace Injury,Severe,Clear,Passenger,Individual,Progressive,2025-12-16,2026-05-04,139.0,True,102691.0,28393.74,8506.7,91888.71,3.62
